@@ -196,47 +196,6 @@ window.PROJECTS = {
     }
   },
 
-  woc: {
-    media: [
-      { t: 'img', s: 'assets/img/woc-title-screen.jpg' },
-      { t: 'img', s: 'assets/img/woc-party-questing.jpg' },
-      { t: 'img', s: 'assets/img/woc-eastbrook-dusk.jpg' },
-      { t: 'img', s: 'assets/img/woc-glimmermere-moongate.jpg' },
-      { t: 'img', s: 'assets/img/woc-hollow-crypt.jpg' },
-      { t: 'img', s: 'assets/img/woc-drowned-temple-altar.jpg' },
-      { t: 'img', s: 'assets/img/woc-restless-dead.jpg' },
-      { t: 'img', s: 'assets/img/woc-vale-bandits.jpg' },
-      { t: 'img', s: 'assets/img/woc-old-greyjaw.jpg' },
-      { t: 'img', s: 'assets/img/woc-vendor-and-bags.jpg' }
-    ],
-    pt: {
-      text: 'MMO de navegador inspirado nos online clássicos. A ideia que sustenta o projeto é "uma simulação, três hospedeiros": o mesmo motor determinístico roda offline no navegador, em servidor autoritativo com contas persistentes, e como ambiente headless de aprendizado por reforço — sem duplicar regra nenhuma.',
-      hl: [
-        '9 classes jogáveis, com 3 especializações de talento cada',
-        '3 zonas de mundo aberto (níveis 1–20) e cerca de 90 quests',
-        '5 masmorras instanciadas e a arena PvP Ashen Coliseum',
-        'Party, troca, duelos e sussurro entre jogadores',
-        'Conteúdo gerado proceduralmente — nenhum arquivo de asset',
-        'Tick fixo de 20 Hz e aleatoriedade com seed: simulação reprodutível',
-        'Ambiente de RL compatível com Gymnasium',
-        'Localizado em 14 idiomas · licença MIT'
-      ]
-    },
-    en: {
-      text: 'Browser MMO inspired by classic-era online games. The idea holding the project together is "one sim, three hosts": the same deterministic engine runs offline in the browser, on an authoritative server with persistent accounts, and as a headless reinforcement-learning environment — without duplicating a single rule.',
-      hl: [
-        '9 playable classes, each with 3 talent specializations',
-        '3 open-world zones (levels 1–20) and around 90 quests',
-        '5 instanced dungeons and the Ashen Coliseum PvP arena',
-        'Parties, trading, duels and whispers between players',
-        'Procedurally generated content — not one asset file',
-        'Fixed 20 Hz tick and seeded randomness: reproducible simulation',
-        'Gymnasium-compatible RL environment',
-        'Localized into 14 languages · MIT licensed'
-      ]
-    }
-  },
-
   vtt: {
     media: [
       { t: 'img', s: 'assets/img/vtt-tv.jpg' },
